@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Summary | Carrying Home: Do Ho Suh</title>
+  <meta name="description" content="Designer and developer summary of Carrying Home, a microsite about the artist Do Ho Suh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brown: #5A322A;
+      --clay: #A9665A;
+      --page: #FBF5F3;
+      --blush: #F6E6E3;
+      --sky: #E9EEF2;
+      --muted: #7A5A52;
+      --line: rgba(90, 50, 42, 0.25);
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Work Sans", "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--brown);
+      background: var(--page);
+    }
+    .wrap { width: min(100% - 2.5rem, 46rem); margin-inline: auto; }
+    header { padding-block: 4rem 2rem; border-bottom: 1px solid var(--line); }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.15; text-wrap: balance; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4rem); margin: 0.5rem 0 1rem; }
+    h2 { font-size: clamp(1.75rem, 4vw, 2.3rem); margin: 0 0 1rem; }
+    h3 { font-size: 1.35rem; margin: 1.75rem 0 0.4rem; }
+    p, li { text-wrap: pretty; }
+    a { color: var(--brown); text-underline-offset: 0.25em; }
+    a:hover { color: var(--clay); }
+    .label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .meta { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 0.25rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.5rem;
+      background: var(--brown);
+      color: var(--page);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .btn:hover { background: var(--clay); color: var(--page); }
+    nav.toc { padding-block: 2rem; border-bottom: 1px solid var(--line); }
+    nav.toc ol { margin: 0.5rem 0 0; padding-left: 1.25rem; columns: 2; column-gap: 2rem; }
+    section { padding-block: 3rem; border-bottom: 1px solid var(--line); }
+    section.band { background: var(--blush); border-bottom: 0; }
+    .timeline { list-style: none; padding: 0; margin: 1.5rem 0 0; }
+    .timeline li {
+      display: grid;
+      grid-template-columns: 7rem 1fr;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      border-top: 1px solid var(--line);
+    }
+    .changes { padding-left: 1.25rem; }
+    .changes li { margin-bottom: 0.4rem; }
+    .pair { display: grid; gap: 0.25rem 1.5rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+    .pair p { margin: 0; }
+    @media (min-width: 640px) { .pair { grid-template-columns: 1fr 1fr; } }
+    footer { padding-block: 2.5rem; font-size: 0.9rem; color: var(--muted); }
+    @media (max-width: 560px) {
+      nav.toc ol { columns: 1; }
+      .timeline li { grid-template-columns: 1fr; gap: 0.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="wrap">
+    <span class="label">Wikipedia article microsite &middot; Summary</span>
+    <h1>Carrying Home: Do Ho Suh</h1>
+    <p>A small site about an artist who sews full-size copies of the homes he&rsquo;s lived in, then folds them into a suitcase.</p>
+    <ul class="meta">
+      <li><strong>Designer / developer:</strong> Yared Belete</li>
+      <li><strong>Creative director:</strong> Lydia Park</li>
+    </ul>
+  </header>
+
+  <nav class="wrap toc" aria-label="Contents">
+    <span class="label">Contents</span>
+    <ol>
+      <li><a href="#topic">Topic</a></li>
+      <li><a href="#feedback">Creative direction</a></li>
+      <li><a href="#design">Design</a></li>
+      <li><a href="#build">Building it</a></li>
+      <li><a href="#challenges">Challenges &amp; successes</a></li>
+      <li><a href="#ai">Use of AI</a></li>
+      <li><a href="#learned">What I learned</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section class="wrap" id="topic">
+      <h2>Topic</h2>
+      <p>[In your own words: did you know Do Ho Suh before this? What surprised you about him?]</p>
+      <p>Lydia&rsquo;s brief came down to one idea: for Suh, home isn&rsquo;t a place, it&rsquo;s something you carry. That gave the site its name and its mood. I wanted it to feel light and quiet, like his fabric, and let the photos of his work do most of the talking.</p>
+    </section>
+
+    <section class="wrap" id="feedback">
+      <h2>Creative direction</h2>
+      <p>Lydia and I met after every stage, and each round of her notes made the site simpler. Early on, she pushed for lighter colors, more space between the photos, and one consistent type style instead of mixing bold and italics. Later, she asked me to cut the site down to the pages that mattered most and give each one its own layout.</p>
+      <p>In our last review, she pointed out that the Selected Works page felt repetitive next to the home page, so I removed it and turned the home page into the main gallery with all six works. She also noticed the &ldquo;tap&rdquo; instructions didn&rsquo;t make sense on a computer, so now desktop says &ldquo;hover&rdquo; and only phones say &ldquo;tap.&rdquo; Finally, I linked each major exhibition to its museum&rsquo;s site and added a button on the Exhibitions page to get back to the gallery.</p>
+    </section>
+
+    <section class="band" id="design">
+      <div class="wrap">
+        <h2>Design</h2>
+        <p>Suh&rsquo;s houses are see-through, so I kept everything soft: a pale pink background, light blush and blue sections, and dark brown text. Headings are a serif and body text is a sans-serif. Earlier versions mixed in bold and italics, and Lydia rightly called that out, so now it&rsquo;s one simple system.</p>
+        <p>When you hover over a work (or tap it on a phone), the photo darkens and a short description fades in. It keeps the photos big and clean until you want to know more.</p>
+      </div>
+    </section>
+
+    <section class="wrap" id="build">
+      <h2>Building it</h2>
+      <p>The site is three pages: a gallery home page, Exhibitions, and About &amp; Contact. Each one has its own layout so they don&rsquo;t feel like copies of each other.</p>
+      <ul class="changes">
+        <li><strong>HTML:</strong> semantic sections, figures with captions, and alt text on every image.</li>
+        <li><strong>CSS:</strong> Grid, Flexbox, custom properties for the colors, and mobile-first media queries.</li>
+        <li><strong>jQuery:</strong> the mobile menu and tap-to-show descriptions on touch screens.</li>
+        <li><strong>Tools:</strong> Claude for coding help, Google Fonts, and GitHub Pages for publishing.</li>
+      </ul>
+    </section>
+
+    <section class="wrap" id="challenges">
+      <h2>Challenges &amp; successes</h2>
+      <h3>Finding images</h3>
+      <p>The hardest part was finding photos of his work that I could actually credit. In the end I only kept the six I could, and cut the rest.</p>
+      <h3>Hover on phones</h3>
+      <p>Phones can&rsquo;t hover, so the descriptions needed a tap version, plus instructions that change depending on the device.</p>
+      <h3>Spacing</h3>
+      <p>Some layouts looked fine on paper but left awkward empty space in the browser. I kept reworking them until nothing looked like it was missing.</p>
+      <p>My biggest success is the home page. You land on it and see all of his work right away, which is what Lydia wanted from the start.</p>
+    </section>
+
+    <section class="band" id="ai">
+      <div class="wrap">
+        <h2>Use of AI</h2>
+        <p>I used Claude throughout the project for development, troubleshooting, content, and iteration. It helped generate portions of the HTML, CSS, and jQuery from Lydia&rsquo;s brief, her notes, and my own feedback, and it helped revise the layouts after each review, build the hover and tap overlays, and find credited image sources.</p>
+        <p>I also used it to draft the site text from the Wikipedia article and to help interpret some of Lydia&rsquo;s shorter notes.</p>
+        <p>Not everything it made worked the first time. Some versions left awkward empty spaces, uneven text, or details I didn&rsquo;t want, like removing the portrait, and a couple of artwork dates were wrong. I reviewed each version, pointed out what needed fixing, and made the final calls on what stayed and what got cut.</p>
+      </div>
+    </section>
+
+    <section class="wrap" id="learned">
+      <h2>What I learned</h2>
+      <p>Working with a creative director taught me to read feedback for what someone means, not just what they wrote. &ldquo;Overlay popup&rdquo; turned out to mean darkening the image, not opening a new window. I also learned that a site is never really done after the first build. Every review made it simpler, and simpler was almost always better.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Carrying Home &middot; Do Ho Suh</p>
+  </footer>
+
+</body>
+</html>
