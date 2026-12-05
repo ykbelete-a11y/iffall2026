@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yared Belete — Interaction Foundations, Fall 2026</title>
+  <style>
+    /* ---------- Base ---------- */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --bg: #f6f5f2;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6b6b70;
+      --accent: #a51417;   /* WashU red */
+      --radius: 10px;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 72px 24px 48px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 5vw, 3.5rem);
+      font-weight: 300;
+      letter-spacing: -0.01em;
+    }
+    header .course {
+      margin: 6px 0 0;
+      font-size: 1.15rem;
+      color: var(--muted);
+    }
+    header .course span { color: var(--accent); }
+
+    /* ---------- Project grid ---------- */
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .project {
+      display: flex;
+      flex-direction: column;
+      background: var(--card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .project:hover,
+    .project:focus-visible {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0,0,0,.12);
+      outline: none;
+    }
+    .project img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #e4e2dd;
+    }
+    .project .info { padding: 18px 22px 24px; }
+    .project .label {
+      margin: 0 0 6px;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .project h2 {
+      margin: 0 0 8px;
+      font-size: 1.25rem;
+      font-weight: 500;
+    }
+    .project .desc {
+      margin: 0;
+      font-size: .95rem;
+      color: var(--muted);
+    }
+    .project .credit {
+      margin: 12px 0 0;
+      font-size: .85rem;
+      color: var(--text);
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      text-align: center;
+      padding: 0 24px 40px;
+      font-size: .85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yared Belete</h1>
+    <p class="course">Interaction Foundations <span>·</span> Fall 2026</p>
+  </header>
+
+  <main>
+    <!-- Recipe page -->
+    <a class="project" href="../recipe/complete/index.html">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Ground_Beef_Crispy_Tacos.jpg/960px-Ground_Beef_Crispy_Tacos.jpg"
+           alt="Ground beef tacos with lettuce, tomato and cheese">
+      <div class="info">
+        <p class="label">Recipe Page</p>
+        <h2>Taco Night: Ground Beef Tacos</h2>
+        <p class="desc">A weeknight recipe designed to be cooked from: prep checklist, tappable ingredient list, a "feeding 8" scale-up, step-by-step instructions and leftover tips.</p>
+      </div>
+    </a>
+
+    <!-- Microsite: Yared as designer / developer -->
+    <a class="project" href="../microsite/final/index.html">
+      <img src="../microsite/final/images/seoul-home.jpg"
+           alt="Do Ho Suh's Seoul Home, a full-size house sewn from pale green silk">
+      <div class="info">
+        <p class="label">Wikipedia Microsite · Designer / Developer</p>
+        <h2>Carrying Home: Do Ho Suh</h2>
+        <p class="desc">A three-page site about the artist who sews full-size fabric copies of the homes he has lived in. Soft, see-through palette, a gallery home page with hover and tap descriptions, and mobile-first layouts.</p>
+        <p class="credit">Creative director: Lydia Park</p>
+      </div>
+    </a>
+
+    <!-- Microsite: Yared as creative director -->
+    <a class="project" href="https://sarahpark05.github.io/iffall2026/microsite/final/index.html">
+      <img src="https://sarahpark05.github.io/iffall2026/microsite/final/images/bauhaus.png"
+           alt="Bauhaus building in Dessau with bold geometric shapes">
+      <div class="info">
+        <p class="label">Wikipedia Microsite · Creative Director</p>
+        <h2>Bauhaus</h2>
+        <p class="desc">A site on the school that reimagined art, craft and technology, with history, people &amp; work, and legacy sections. I wrote the content outline and creative brief and gave feedback at every stage.</p>
+        <p class="credit">Designer / developer: Sarah Park</p>
+      </div>
+    </a>
+  </main>
+
+  <footer>
+    Sam Fox School of Design &amp; Visual Arts · Washington University in St. Louis
+  </footer>
+
+</body>
+</html>
